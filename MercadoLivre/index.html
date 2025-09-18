@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado Livre - Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-upper-bar">
+            <a href="#" class="promo-banner">
+                <img src="https://http2.mlstatic.com/D_Q_NP_609712-MLA71822818619_092023-R.webp" alt="Promoção">
+            </a>
+        </div>
+
+        <div class="header-main">
+            <div class="header-main-content">
+                <div class="header-logo">
+                    <a href="/">
+                        <img src="img/mercadologo.png" alt="Mercado Livre Logo">
+                    </a>
+                </div>
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Buscar produtos, marcas e muito mais...">
+                    <button class="search-button"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-ads">
+                    <a href="#">
+                        <img src="https://http2.mlstatic.com/D_NQ_814981-MLA72081702891_102023-OO.webp" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="header-nav-bottom">
+            <div class="header-nav-content">
+                <div class="nav-location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="location-label">Informe seu</span>
+                        <span class="location-zip">CEP</span>
+                    </div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#">Categorias</a></li>
+                    <li><a href="#">Ofertas</a></li>
+                    <li><a href="#">Histórico</a></li>
+                    <li><a href="#">Moda</a></li>
+                    <li><a href="#">Vender</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+                <div class="nav-user-options">
+                    <a href="#">Crie a sua conta</a>
+                    <a href="#">Entre</a>
+                    <a href="#">Compras</a>
+                    <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="hero-carousel-container">
+            <div class="hero-carousel-track">
+                <div class="carousel-slide">
+                    <img src="/img/MInhon.jpg" alt="Promoção 1">
+                </div>
+                <div class="carousel-slide">
+                    <img src="/img/descontaço.webp" alt="Promoção 2">
+                </div>
+                <div class="carousel-slide">
+                    <img src="/img/sertanejo.webp" alt="Promoção 3">
+                </div>
+            </div>
+            <div class="carousel-nav">
+                <div class="nav-dots-container"></div>
+            </div>
+        </section>
+
+        <section class="info-cards-section">
+            <div class="info-cards-wrapper">
+                <div class="info-card">
+                    <img src="https://http2.mlstatic.com/D_Q_NP_890066-MLB69657279313_052023-W.webp" alt="Carro">
+                    <div class="card-text-content">
+                        <h4>Visto recentemente</h4>
+                        <p class="item-description">Chevrolet Impala 55 V8</p>
+                        <p class="item-price">R$ 350.000</p>
+                    </div>
+                </div>
+                <div class="info-card empty-card">
+                    <i class="fas fa-map-marker-alt card-icon"></i>
+                    <h4>Insira sua localização</h4>
+                    <p>Confira os custos e prazos de entrega.</p>
+                    <a href="#">Informar localização</a>
+                </div>
+                <div class="info-card empty-card">
+                    <i class="fas fa-user-circle card-icon"></i>
+                    <h4>Entre na sua conta</h4>
+                    <p>Aproveite ofertas para comprar tudo o que quiser.</p>
+                    <a href="#">Entrar na sua conta</a>
+                </div>
+                <div class="info-card empty-card">
+                    <i class="fas fa-wallet card-icon"></i>
+                    <h4>Meios de pagamento</h4>
+                    <p>Pague suas compras com rapidez e segurança.</p>
+                    <a href="#">Mostrar meios</a>
+                </div>
+                <div class="info-card empty-card">
+                    <i class="fas fa-dollar-sign card-icon"></i>
+                    <h4>Menos de R$100</h4>
+                    <p>Confira produtos com preços baixos.</p>
+                    <a href="#">Mostrar produtos</a>
+                </div>
+                <div class="info-card empty-card">
+                    <i class="fas fa-fire card-icon"></i>
+                    <h4>Mais vendidos</h4>
+                    <p>Confira os produtos que são tendência.</p>
+                    <a href="#">Ir para Mais vendidos</a>
+                </div>
+                <button class="carousel-arrow right-arrow"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+        <section class="recently-viewed">
+            <h3>Inspirado no último visto</h3>
+            <div class="carousel-items">
+                </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-cookies">
+            <p>Usamos cookies para melhorar sua experiência no Mercado Livre. Consulte mais informações na nossa <a href="#">Política de Privacidade</a>.</p>
+            <button class="btn-secondary">Aceitar cookies</button>
+            <button class="btn-secondary">Configurar cookies</button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
